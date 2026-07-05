@@ -32,8 +32,7 @@ Building intelligent systems, exploring data, and turning ideas into real-world 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
+![Dart]  
 ---
 
 ## Machine Learning
@@ -61,54 +60,10 @@ Building intelligent systems, exploring data, and turning ideas into real-world 
 
 ---
 
-# 📚 Currently Learning
 
-- Deep Learning
-- Computer Vision
-- Large Language Models (LLMs)
-- MLOps
-- Feature Engineering
-- Model Optimization
 
----
 
-# 🎯 Current Goals
 
-- Build impactful ML projects
-- Participate in Kaggle competitions
-- Publish high-quality open-source repositories
-- Learn production-grade MLOps
-- Explore AI for healthcare
-
----
-
-# 📈 GitHub Activity
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
-
-![](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&column=4)
-
----
-
-# 📂 Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| 🧠 Alzheimer's Detection | Machine Learning pipeline for disease prediction |
-| 🧬 ClinVar Analysis | Variant pathogenicity classification |
-| 📈 Data Analysis Projects | Exploratory Data Analysis & Visualization |
-| 🤖 Machine Learning Algorithms | From scratch implementations |
-| 🏆 Kaggle Notebooks | Competition solutions and experiments |
-
----
-
-# 📫 Connect
-
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: YOUR_LINKEDIN
-- Kaggle: YOUR_KAGGLE
-
----
 
 <div align="center">
 
